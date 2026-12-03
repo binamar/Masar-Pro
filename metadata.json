@@ -1,0 +1,6 @@
+{
+  "name": "مسار برو — إكسل وبايثون",
+  "description": "تطبيق تعلّم مصغّر تفاعلي لإتقان مايكروسوفت إكسل ولغة بايثون من الصفر عبر 67 تمريناً عملياً والبحث المعمّق، مع دعم التثبيت دون اتصال وتصدير أندرويد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
